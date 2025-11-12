@@ -1,0 +1,15 @@
+body {
+    font-size: 15pt;
+}
+body {
+  padding-top: 90px; /* sesuaikan dengan tinggi navbar */
+}
+
+.flat-carousel {
+  height: 65%;
+  object-fit: cover;
+}
+.navbar {
+  padding top:25px;
+  padding-bottom:12px;
+}
